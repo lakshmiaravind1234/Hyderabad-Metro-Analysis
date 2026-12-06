@@ -75,13 +75,6 @@ selected_dates = st.sidebar.date_input(
 # Dashboard Page Navigation
 st.sidebar.markdown("---")
 st.sidebar.subheader("Dashboard Pages")
-
-st.sidebar.page_link(
-    "Metro_Overview.py",
-    label="Metro Overview",
-    icon="🚇"
-)
-
 st.sidebar.page_link(
     "pages/Customer_Experience.py",
     label="Customer Experience",
