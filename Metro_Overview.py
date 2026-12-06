@@ -73,25 +73,7 @@ selected_dates = st.sidebar.date_input(
 )
 
 # Dashboard Page Navigation
-st.sidebar.markdown("---")
-st.sidebar.subheader("Dashboard Pages")
-st.sidebar.page_link(
-    "pages/Customer_Experience.py",
-    label="Customer Experience",
-    icon="👥"
-)
 
-st.sidebar.page_link(
-    "pages/Peak_hours_Operations.py",
-    label="Peak Hours & Operations",
-    icon="🚉"
-)
-
-st.sidebar.page_link(
-    "pages/Revenue_analysis.py",
-    label="Revenue Analysis",
-    icon="💰"
-)
 
 # Apply filters
 filtered_df = df.copy()
